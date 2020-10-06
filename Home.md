@@ -2,7 +2,7 @@
 
 ## Quickstart ##
 
-Start from the supplied template example. For more advanced uses, and more extensions, see the source code for [Snes9x GX](https://github.com/dborth/snes9xgx), [FCE Ultra GX](https://github.com/dborth/fceugx), and [Visual Boy Advance GX](https://github.com/dborth/vbagx). A copy of the documentation is included, or you can read it [online](http://www.wiimc.org/libwiigui/).
+Start from the supplied template example. For more advanced uses, and more extensions, see the source code for [Snes9x GX](https://github.com/dborth/snes9xgx), [FCE Ultra GX](https://github.com/dborth/fceugx), and [Visual Boy Advance GX](https://github.com/dborth/vbagx). A copy of the documentation is included, or you can read it [online](http://dborth.github.io/libwiigui/).
 
 ## Documentation ##
 
