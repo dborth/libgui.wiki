@@ -4,6 +4,10 @@
 
 Start from the supplied template example. For more advanced uses, and more extensions, see the source code for [Snes9x GX](https://github.com/dborth/snes9xgx), [FCE Ultra GX](https://github.com/dborth/fceugx), and [Visual Boy Advance GX](https://github.com/dborth/vbagx). A copy of the documentation is included, or you can read it [online](http://www.wiimc.org/libwiigui/).
 
+## Documentation ##
+
+http://dborth.github.io/libwiigui/
+
 ## Compiling ##
 
   1. Ensure that you have [devkitPPC r24 and libogc 1.8.7](http://www.devkitpro.org) or higher installed. If you have an older version, completely uninstall it first.
