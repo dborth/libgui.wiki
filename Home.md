@@ -10,12 +10,17 @@ http://dborth.github.io/libwiigui/
 
 ## Compiling ##
 
-  1. Ensure that you have [devkitPPC r24 and libogc 1.8.7](http://www.devkitpro.org) or higher installed. If you have an older version, completely uninstall it first.
-  1. Download and copy the [ported libraries](http://sourceforge.net/projects/devkitpro/files/portlibs) to your PPC portlibs folder (on Windows this is c:\devkitPro\portlibs\ppc)
-  1. Download the source.
-  1. Run Programmer's Notepad (installed with devkitPro)
-  1. Find the Makefile from the source you downloaded. Click Tools > Make.
-  1. You're done!
+  1. Use the devkitPro installer to get started. Install devkitPPC (Wii/GameCube)
+  1. Update using Pacman  
+     `pacman -Syu`
+  1. Install portlibs (dependencies) using devkitPro Pacman  
+     `pacman -S ppc-bzip2 ppc-freetype ppc-libjpeg-turbo ppc-libogg ppc-libpng ppc-libvorbisidec ppc-mpg123 ppc-mxml ppc-pkg-config ppc-zlib`
+  1. Replace libfreetype with an older version. The most current version isn't stable.  
+     * Files: https://github.com/dborth/libwiigui/tree/master/buildtools  
+     * Copy to (example): C:\devkitPro\portlibs\ppc\lib
+  1. Use the git command line or your favorite IDE to checkout the code. Eclipse is a good free option - https://eclipseide.org/
+  1. Run 'make' from the command line from within the project directory to build
+  1. A dol will be written to the executables directory
 
 ## Credits ##
 
