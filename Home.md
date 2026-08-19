@@ -1,12 +1,12 @@
-**libwiigui** is a GUI library for the Wii, created to help structure the design of a complicated GUI interface, and to enable an author to create a sophisticated, feature-rich GUI. It was originally conceived and written after I started to design a GUI for Snes9x GX, and found libwiisprite and GRRLIB inadequate for the purpose. It uses GX for drawing, and makes use of PNGU for displaying images and FreeTypeGX for text. It was designed to be flexible and is easy to modify - don't be afraid to change the way it works or expand it to suit your GUI's purposes! If you do, and you think your changes might benefit others, please share them so they might be added to the project!
+**libwiigui** is a GUI library for the Wii, created to help structure the design of a complicated GUI interface, and to enable an author to create a sophisticated, feature-rich GUI. It was originally conceived and written after I started to design a GUI for Snes9x GX, and found libwiisprite and GRRLIB inadequate for the purpose. It uses GX for drawing, and makes use of PNG for displaying images and FreeType for text. It was designed to be flexible and is easy to modify - don't be afraid to change the way it works or expand it to suit your GUI's purposes! If you do, and you think your changes might benefit others, please share them so they might be added to the project!
 
 ## Quickstart ##
 
-Start from the supplied template example. For more advanced uses, and more extensions, see the source code for [Snes9x GX](https://github.com/dborth/snes9xgx), [FCE Ultra GX](https://github.com/dborth/fceugx), and [Visual Boy Advance GX](https://github.com/dborth/vbagx). A copy of the documentation is included, or you can read it [online](http://dborth.github.io/libwiigui/).
+Start from the supplied template example. For more advanced uses, and more extensions, see the source code for [Snes9x GX](https://github.com/dborth/snes9xgx), [FCE Ultra GX](https://github.com/dborth/fceugx), and [Visual Boy Advance GX](https://github.com/dborth/vbagx). A copy of the documentation is included, or you can read it [online](http://dborth.github.io/libgui/).
 
 ## Documentation ##
 
-http://dborth.github.io/libwiigui/
+http://dborth.github.io/libgui/
 
 ## Compiling ##
 
