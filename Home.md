@@ -1,4 +1,4 @@
-**libwiigui** is a GUI library for the Wii, created to help structure the design of a complicated GUI interface, and to enable an author to create a sophisticated, feature-rich GUI. It was originally conceived and written after I started to design a GUI for Snes9x GX, and found libwiisprite and GRRLIB inadequate for the purpose. It uses GX for drawing, and makes use of PNG for displaying images and FreeType for text. It was designed to be flexible and is easy to modify - don't be afraid to change the way it works or expand it to suit your GUI's purposes! If you do, and you think your changes might benefit others, please share them so they might be added to the project!
+**libgui** is a platform agnostic GUI library originally written for the Wii and GameCube, created to help structure the design of a complicated GUI interface, and to enable an author to create a sophisticated, feature-rich GUI. It was originally conceived and written after I started to design a GUI for Snes9x GX, and found libwiisprite and GRRLIB inadequate for the purpose. It uses PNG for displaying images and FreeType for text. It was designed to be flexible and is easy to modify - don't be afraid to change the way it works or expand it to suit your GUI's purposes! If you do, and you think your changes might benefit others, please share them so they might be added to the project!
 
 ## Quickstart ##
 
@@ -15,13 +15,10 @@ http://dborth.github.io/libgui/
      `pacman -Syu`
   1. Install portlibs (dependencies) using devkitPro Pacman  
      `pacman -S ppc-bzip2 ppc-freetype ppc-libjpeg-turbo ppc-libogg ppc-libpng ppc-libvorbisidec ppc-mpg123 ppc-mxml ppc-pkg-config ppc-zlib`
-  1. Replace libfreetype with an older version. The most current version isn't stable.  
-     * Files: https://github.com/dborth/libwiigui/tree/master/buildtools  
-     * Copy to (example): C:\devkitPro\portlibs\ppc\lib
   1. Use the git command line or your favorite IDE to checkout the code. Eclipse is a good free option - https://eclipseide.org/
   1. Run 'make' from the command line from within the project directory to build
   1. A dol will be written to the executables directory
 
 ## Credits ##
 
-This library was wholly designed and written by Tantric. Thanks to the authors of PNGU and FreeTypeGX, of which this library makes use. Thanks also to the authors of GRRLIB and libwiisprite for laying the foundations and to Peter de Man for the background music used in the included demo/template.
+This library was wholly designed and written by Daryl Borth. Thanks to the authors of GRRLIB and libwiisprite for laying the foundations and to Peter de Man for the background music used in the included demo/template.
