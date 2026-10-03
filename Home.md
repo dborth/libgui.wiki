@@ -1,23 +1,32 @@
-**libgui** is a platform agnostic GUI library originally written for the Wii and GameCube, created to help structure the design of a complicated GUI interface, and to enable an author to create a sophisticated, feature-rich GUI. It was originally conceived and written after I started to design a GUI for Snes9x GX, and found libwiisprite and GRRLIB inadequate for the purpose. It uses PNG for displaying images and FreeType for text. It was designed to be flexible and is easy to modify - don't be afraid to change the way it works or expand it to suit your GUI's purposes! If you do, and you think your changes might benefit others, please share them so they might be added to the project!
+# libgui
 
-## Quickstart ##
+A platform-agnostic GUI library for the **GameCube, Wii and Wii U**, created to help structure complicated GUI interfaces. It powers [Snes9x GX](https://github.com/dborth/snes9xgx), [FCE Ultra GX](https://github.com/dborth/fceugx) and [Visual Boy Advance GX](https://github.com/dborth/vbagx).
 
-Start from the supplied template example. For more advanced uses, and more extensions, see the source code for [Snes9x GX](https://github.com/dborth/snes9xgx), [FCE Ultra GX](https://github.com/dborth/fceugx), and [Visual Boy Advance GX](https://github.com/dborth/vbagx). A copy of the documentation is included, or you can read it [online](http://dborth.github.io/libgui/).
+The README, CHANGELOG and `doc/` guides in the repository are the single source of truth, so this wiki is only a signpost to them.
 
-## Documentation ##
+## Read
 
-http://dborth.github.io/libgui/
+* [README](https://github.com/dborth/libgui/blob/master/README.md): [Features](https://github.com/dborth/libgui/blob/master/README.md#features), [Supported Platforms](https://github.com/dborth/libgui/blob/master/README.md#supported-platforms) and [Architecture](https://github.com/dborth/libgui/blob/master/README.md#architecture)
+* [Quickstart](https://github.com/dborth/libgui/blob/master/README.md#quickstart): start from the template app in `source/demo.cpp`
+* [API documentation](https://dborth.github.io/libgui/): generated with doxygen on every push to `master`
+* [CHANGELOG](https://github.com/dborth/libgui/blob/master/CHANGELOG.md)
 
-## Compiling ##
-  1. Use the devkitPro installer to get started. Install devkitPPC (Wii/GameCube)
-  1. Update using Pacman  
-     `pacman -Syu`
-  1. Install portlibs (dependencies) using devkitPro Pacman  
-     `pacman -S ppc-bzip2 ppc-freetype ppc-libjpeg-turbo ppc-libogg ppc-libpng ppc-libvorbisidec ppc-mpg123 ppc-mxml ppc-pkg-config ppc-zlib`
-  1. Setup libogc2 with the instructions here: https://github.com/extremscorner/libogc2
-  1. Use the git command line or your favorite IDE to checkout the code. Eclipse is a good free option - https://eclipseide.org/
-  1. Run 'make' from the command line from within the project directory to build
+## Topic guides
 
-## Credits ##
+* [Building](https://github.com/dborth/libgui/blob/master/doc/building.md): toolchain, dependencies and build steps for all three consoles
+* [Storage](https://github.com/dborth/libgui/blob/master/doc/storage.md)
+* [Network shares (SMB)](https://github.com/dborth/libgui/blob/master/doc/network-shares.md)
+* [Input](https://github.com/dborth/libgui/blob/master/doc/input.md)
+* [Audio](https://github.com/dborth/libgui/blob/master/doc/audio.md)
+* [Threading](https://github.com/dborth/libgui/blob/master/doc/threading.md)
+* [Logging](https://github.com/dborth/libgui/blob/master/doc/logging.md)
 
-This library was wholly designed and written by Daryl Borth. Thanks to the authors of GRRLIB and libwiisprite for laying the foundations and to Peter de Man for the background music used in the included demo/template.
+## Latest build
+
+The rolling [Pre-release](https://github.com/dborth/libgui/releases/tag/Pre-release) holds the latest `.dol`, `.rpx` and `.wuhb` demo builds.
+
+## Contributing
+
+Suggestions, bug reports and pull requests are welcome via [issues](https://github.com/dborth/libgui/issues). If you extend libgui and think your changes would benefit others, please share them.
+
+See also the README's [Credits](https://github.com/dborth/libgui/blob/master/README.md#credits).
